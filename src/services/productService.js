@@ -1,4 +1,4 @@
-// Simple product service used by unit tests
+
 const _initialProducts = [
     { id: 1, name: 'Laptop', price: 999.99, stock: 10, minStock: 5 },
     { id: 2, name: 'Mouse', price: 29.99, stock: 3, minStock: 10 },

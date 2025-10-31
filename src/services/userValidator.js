@@ -1,4 +1,3 @@
-// Simple user validation utility used by unit tests
 function validateUser(user) {
     const errors = [];
 
@@ -7,12 +6,12 @@ function validateUser(user) {
         return { valid: false, errors };
     }
 
-    // Email validation: must exist and be a simple valid string containing '@'
+    
     if (!user.email || typeof user.email !== 'string' || !user.email.includes('@')) {
         errors.push('Invalid or missing email');
     }
 
-    // Age validation: must be a number and at least 18
+    
     const ageNum = user.age === undefined || user.age === null ? NaN : Number(user.age);
     if (isNaN(ageNum)) {
         errors.push('Invalid or missing age');
